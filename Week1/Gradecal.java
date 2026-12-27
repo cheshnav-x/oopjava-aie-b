@@ -14,7 +14,7 @@ public class Gradecal {
 
         int per = (m1+m2+m3+m4+m5)/(5);
 
-        if (per>500 || per<0)
+        if (per>100 || per<0)
             System.out.println("Enter the correct values.");
 
         if (per >= 90)
